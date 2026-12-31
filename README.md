@@ -33,7 +33,7 @@ In this captured import, the editor identifies instruction 13 and points to the 
 
 ## Roleplaying integration
 
-The map data model separates reusable components, placement rules and saved map chunks. The design question is how to connect board positions and events to a rules system while keeping map editing independent. My [private combat assistant case study](https://github.com/JRCald94/JRCald94#combat-assistant) covers the rules-data side. A live connection between the two is not demonstrated here.
+The map data model separates reusable components, placement rules and saved map chunks. The design question is how to connect board positions and events to a rules system while keeping map editing independent. My [TTRPG Assistant case study](https://github.com/JRCald94/TTRPG-Assistant) covers the rules-data side. A live connection between the two is not demonstrated here.
 
 ## My contribution
 I define product requirements, interaction behavior, procedural generation rules, reusable structures and the criteria used to validate AI-generated implementations. I investigate competing tools and iterate on usability and defects. Code implementation is AI-assisted.
